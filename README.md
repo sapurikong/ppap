@@ -1,4 +1,4 @@
-# inclusive-chart-vite
+# coding-guidelines
 
 ## 概要
 

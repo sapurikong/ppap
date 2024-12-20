@@ -203,11 +203,13 @@ export const InteractiveBubbleChart: React.VFC = () => {
             <AbstractBubbleChart
               width={width}
               height={height}
-              rawData={dataList}
-              bubbleSize={bubbleSize}
-              bubbleColor={bubbleColor}
-              xAxis={xAxis}
-              yAxis={yAxis}
+              inputData={dataList}
+              inputDimList={dimList}
+              bubbleSizeKey={bubbleSize}
+              bubbleColorKey={bubbleColor}
+              bubbleTitle={(d) => d.name + "@" + d.address}
+              xAxisKey={xAxis}
+              yAxisKey={yAxis}
             />
           </div>
         </div>
